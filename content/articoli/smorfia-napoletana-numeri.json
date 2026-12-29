@@ -1,7 +1,7 @@
 {
   "slug": "smorfia-napoletana-numeri",
   "titolo": "Smorfia napoletana: i numeri da 1 a 90 e il loro significato",
-  "descrizione": "Che cos'è la smorfia napoletana, da dove viene il nome e quali sono i numeri più famosi: il morto, il morto che parla, la paura, il terremoto.",
+  "descrizione": "Che cos'è la smorfia napoletana, da dove viene il nome e quali sono i numeri più famosi: il morto, il morto che parla, la paura, il pazzo.",
   "data": "2026-12-29",
   "categoria": "Tradizioni e feste",
   "tag": [
@@ -9,7 +9,7 @@
     "numeri della smorfia",
     "47 morto che parla",
     "90 la paura",
-    "23 terremoto",
+    "22 il pazzo",
     "sogni e numeri",
     "lotto",
     "tombola napoletana"
@@ -21,7 +21,7 @@
     "Tombola",
     "Morfeo"
   ],
-  "sommario": "La **smorfia napoletana** è il repertorio popolare che abbina a sogni, persone, oggetti e fatti un **numero da 1 a 90**, da giocare al Lotto o da chiamare a tombola. Tra i più noti ci sono **47, il morto**, **48, il morto che parla**, **90, la paura**, e **23, il terremoto**. L'origine del nome viene spesso collegata a **Morfeo**, divinità dei sogni, ma non è certa. È tradizione e gioco, non un metodo di previsione.",
+  "sommario": "La **smorfia napoletana** è il repertorio popolare che abbina a sogni, persone, oggetti e fatti un **numero da 1 a 90**, da giocare al Lotto o da chiamare a tombola. Tra i più noti ci sono **47, il morto**, **48, il morto che parla**, **90, la paura**, e **22, il pazzo**. L'origine del nome viene spesso collegata a **Morfeo**, divinità dei sogni, ma non è certa. È tradizione e gioco, non un metodo di previsione.",
   "punti_chiave": [
     "I numeri vanno da 1 a 90, come nel Lotto.",
     "47 è il morto, 48 il morto che parla.",
@@ -54,12 +54,13 @@
         "8: la Madonna",
         "18: il sangue",
         "22: il pazzo",
-        "23: il terremoto",
+        "23: lo scemo",
         "25: Natale",
-        "30: il pane",
+        "37: il monaco",
         "47: il morto",
         "48: il morto che parla",
-        "63: il prete",
+        "50: il pane",
+        "63: la sposa",
         "90: la paura"
       ]
     },
@@ -104,7 +105,7 @@
         "La forza della smorfia sta anche nel linguaggio. Dire «fa 90» per indicare uno spavento o citare il 47 parlando di un defunto è un modo di comunicare che molti capiscono anche senza aver mai giocato.",
         "Il teatro napoletano ha raccontato spesso la passione per il Lotto. In *Non ti pago* di Eduardo De Filippo, per esempio, la vincita di un terno sognato diventa motivo di una lunga contesa: a chi appartengono i numeri dati in sogno da un parente defunto? La domanda fa ridere, ma descrive bene quanto sul serio si prendessero quelle apparizioni.",
         "Accanto alle tabelle stampate esistono le versioni di famiglia. Una nonna può sostenere che un certo oggetto valga un numero diverso da quello riportato dal libro, e di solito nessuno ha il coraggio di contraddirla. È il segno di una cultura orale che cambia passando di bocca in bocca.",
-        "Per questo conviene considerare la smorfia come un archivio di immagini popolari più che un codice fisso: dice che cosa colpiva, spaventava o faceva sorridere le persone, dal prete al topo, dal pane al terremoto. Il valore è culturale. La fortuna, invece, non consulta alcun libro."
+        "Per questo conviene considerare la smorfia come un archivio di immagini popolari più che un codice fisso: dice che cosa colpiva, spaventava o faceva sorridere le persone, dal monaco ai topolini, dal pane alla paura. Il valore è culturale. La fortuna, invece, non consulta alcun libro."
       ]
     }
   ],
@@ -132,8 +133,8 @@
   ],
   "fonti": [
     {
-      "titolo": "Treccani: smorfia",
-      "url": "https://www.treccani.it/enciclopedia/smorfia/"
+      "titolo": "Treccani, Vocabolario: smorfia",
+      "url": "https://www.treccani.it/vocabolario/smorfia2/"
     },
     {
       "titolo": "Wikipedia: Smorfia napoletana",

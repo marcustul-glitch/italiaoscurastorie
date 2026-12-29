@@ -34,7 +34,7 @@
     {
       "titolo": "Quando la scuola è diventata obbligatoria",
       "paragrafi": [
-        "La data di partenza è il **1859**. La **legge Casati**, dal nome del ministro Gabrio Casati, fu approvata nel Regno di Sardegna e poi estesa all'Italia unita nel 1861. Riordinava l'intera istruzione, dalle elementari all'università.",
+        "La data di partenza è il **1859**. La **legge Casati**, dal nome del ministro Gabrio Casati, fu approvata nel Regno di Sardegna e poi estesa gradualmente, tra il 1859 e i primi anni dopo l'Unità, alle altre province del Regno d'Italia. Riordinava l'intera istruzione, dalle elementari all'università.",
         "Per le elementari stabiliva un corso inferiore di due anni, gratuito e obbligatorio, e uno superiore di altri due. Il principio c'era. La difficoltà era farlo rispettare."
       ]
     },
@@ -110,7 +110,7 @@
   "faq": [
     {
       "domanda": "Quando è nato l'obbligo scolastico in Italia?",
-      "risposta": "Con la legge Casati del 1859, estesa al Regno d'Italia nel 1861."
+      "risposta": "Con la legge Casati del 1859, estesa gradualmente alle province del Regno d'Italia dopo l'Unità."
     },
     {
       "domanda": "Cosa stabiliva la legge Coppino?",
@@ -139,12 +139,12 @@
       "url": "https://it.wikipedia.org/wiki/Legge_Coppino"
     },
     {
-      "titolo": "Treccani: legge Casati",
-      "url": "https://www.treccani.it/enciclopedia/legge-casati/"
+      "titolo": "Treccani, Dizionario Biografico: Gabrio Casati",
+      "url": "https://www.treccani.it/enciclopedia/gabrio-casati_(Dizionario-Biografico)/"
     },
     {
-      "titolo": "Treccani: legge Coppino",
-      "url": "https://www.treccani.it/enciclopedia/legge-coppino/"
+      "titolo": "Treccani, Dizionario Biografico: Michele Coppino",
+      "url": "https://www.treccani.it/enciclopedia/michele-coppino_(Dizionario-Biografico)/"
     },
     {
       "titolo": "Gazzetta Ufficiale, 17 giugno 1911: legge n. 487",

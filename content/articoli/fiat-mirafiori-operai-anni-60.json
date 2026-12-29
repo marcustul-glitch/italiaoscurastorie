@@ -22,12 +22,12 @@
     "Fatti di piazza Statuto",
     "FIAT 600"
   ],
-  "sommario": "**Fiat Mirafiori** è il grande stabilimento di Torino inaugurato il **15 maggio 1939**, ampliato nel 1956 e diventato negli anni del boom il simbolo dell'industria italiana. Vi nacquero milioni di utilitarie, come la **600** e la **500**, e vi lavorarono decine di migliaia di operai, moltissimi arrivati dal Sud: circa **52.000 addetti nel 1967**. La catena di montaggio garantiva un salario stabile, ma imponeva ritmi duri e rigida disciplina.",
+  "sommario": "**Fiat Mirafiori** è il grande stabilimento di Torino inaugurato il **15 maggio 1939**, ampliato nel 1956 e diventato negli anni del boom il simbolo dell'industria italiana. Vi nacquero milioni di utilitarie, come la **600** e la **500**, e vi lavorarono decine di migliaia di operai, moltissimi arrivati dal Sud: tra la fine degli anni Sessanta e gli anni Settanta gli addetti erano **oltre 50.000**, secondo alcune stime fino a circa 60.000. La catena di montaggio garantiva un salario stabile, ma imponeva ritmi duri e rigida disciplina.",
   "punti_chiave": [
     "Mirafiori fu inaugurata il 15 maggio 1939.",
     "Nel 1956 fu ampliata con Mirafiori Sud.",
     "La 600 nacque nel 1955 e la nuova 500 nel 1957.",
-    "Nel 1967 lo stabilimento contava circa 52.000 addetti.",
+    "Tra anni Sessanta e Settanta lo stabilimento superava i 50.000 addetti.",
     "Nel luglio 1962 a Torino esplosero gli scontri di piazza Statuto."
   ],
   "sezioni": [
@@ -76,7 +76,7 @@
     {
       "titolo": "Mirafiori dopo il boom",
       "paragrafi": [
-        "L'occupazione rimase altissima per tutto il decennio successivo: nel 1980 si contavano circa 57.700 addetti. Poi automazione, crisi e nuove strategie industriali ridussero drasticamente il numero di lavoratori.",
+        "L'occupazione rimase altissima per tutto il decennio successivo: intorno al 1980 gli addetti erano ancora più di 50.000. Poi automazione, crisi e nuove strategie industriali ridussero drasticamente il numero di lavoratori.",
         "Lo stabilimento esiste ancora, molto diverso da allora. Per Torino Mirafiori non è soltanto un impianto: è il nome di un quartiere e di una memoria collettiva, fatta di sirene, tute blu e cognomi arrivati da tutta Italia."
       ]
     },
@@ -104,7 +104,7 @@
     },
     {
       "domanda": "Quanti operai lavoravano a Mirafiori?",
-      "risposta": "Circa 52.000 nel 1967 e 57.700 nel 1980."
+      "risposta": "Oltre 50.000 tra la fine degli anni Sessanta e il 1980; le stime variano a seconda delle fonti e dei reparti conteggiati."
     },
     {
       "domanda": "Quali auto simbolo nacquero in quegli anni?",
