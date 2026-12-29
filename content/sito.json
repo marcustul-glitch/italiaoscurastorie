@@ -1,0 +1,18 @@
+{
+  "nome": "Italia Oscura",
+  "url": "https://italiaoscurastorie.it",
+  "slogan": "Storie vere che le cartoline non mostrano",
+  "descrizione": "Italia Oscura racconta le storie vere e dimenticate della storia italiana: misteri, tragedie, leggi assurde e curiosità dall'antica Roma al Novecento, con fonti verificate e video ogni giorno.",
+  "intro": "Misteri, tragedie dimenticate, leggi assurde e piccoli eroi: articoli con fonti e due nuovi video ogni giorno, dall'antica Roma al Novecento.",
+  "social": [
+    { "nome": "YouTube", "etichetta": "@ItaliaOscuraStorie", "url": "https://www.youtube.com/@ItaliaOscuraStorie" },
+    { "nome": "Shorts", "etichetta": "Storie in 60 secondi", "url": "https://www.youtube.com/@ItaliaOscuraStorie/shorts" },
+    { "nome": "TikTok", "etichetta": "@italiaoscurastorie", "url": "https://www.tiktok.com/@italiaoscurastorie" }
+  ],
+  "chi_siamo": [
+    "**Italia Oscura** nasce per raccontare il lato nascosto della storia italiana: quello che non finisce sulle cartoline. Emigrazione, terremoti, leggi dimenticate, superstizioni, la vita quotidiana nell'antica Roma.",
+    "Ogni storia parte da **fatti documentati**: libri di storia, enciclopedie come la Treccani, archivi, enti pubblici e fonti antiche. Ogni articolo elenca le sue fonti in fondo alla pagina, così puoi verificarle.",
+    "Nei video ci accompagna **Nino**, un personaggio inventato che vive gli eventi in prima persona. Nino è finzione; i fatti che attraversa no. Quando un racconto è una leggenda, lo diciamo chiaramente.",
+    "Pubblichiamo due video al giorno su [YouTube](https://www.youtube.com/@ItaliaOscuraStorie), alle 14:30 e alle 20:30, più brevi racconti su Shorts e [TikTok](https://www.tiktok.com/@italiaoscurastorie). Ogni video ha il suo articolo su questo sito."
+  ]
+}
