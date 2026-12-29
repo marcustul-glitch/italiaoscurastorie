@@ -23,6 +23,12 @@
     "Legge Daneo-Credaro",
     "Edmondo De Amicis"
   ],
+  "video": {
+    "youtube": "max4eAeTaU4",
+    "titolo": "Stipendio da maestro nell'Italia dell'Ottocento: fare la fame",
+    "pubblicato": "2026-12-29T20:30:00+01:00",
+    "durata": "PT10M48S"
+  },
   "sommario": "Il **maestro nell'Ottocento** italiano era pagato dal **Comune** e spesso guadagnava molto poco: in una buona scuola di città si poteva arrivare a circa **1.200 lire l'anno**, in campagna a poche centinaia. Le **maestre** ricevevano circa un terzo in meno. Si insegnava in classi affollatissime, in un Paese dove nel 1861 quasi quattro abitanti su cinque erano analfabeti. Solo nel **1911**, con la legge Daneo-Credaro, lo Stato si fece carico di gran parte delle scuole elementari.",
   "punti_chiave": [
     "Nel 1861 era analfabeta circa il 78% della popolazione.",
@@ -148,5 +154,6 @@
   "correlati": [
     "legge-casati-coppino-obbligo-scolastico",
     "analfabetismo-italia-1861"
-  ]
+  ],
+  "nota": "Nino, il protagonista del video, è un personaggio inventato."
 }
