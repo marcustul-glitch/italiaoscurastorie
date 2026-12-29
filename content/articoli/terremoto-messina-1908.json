@@ -103,6 +103,9 @@
     { "titolo": "Il giorno dopo il terremoto: i soccorsi russi e inglesi", "url": "https://dariodepasquale.it/il-giorno-dopo-il-terremoto-i-soccorsi-russi-e-inglesi/" },
     { "titolo": "Wikipedia: Gaetano Salvemini", "url": "https://it.wikipedia.org/wiki/Gaetano_Salvemini" }
   ],
-  "correlati": [],
+  "correlati": [
+    "norme-antisismiche-1909",
+    "colapesce-leggenda-siciliana"
+  ],
   "nota": "Nel video la storia è raccontata attraverso Nino, un personaggio inventato. I fatti, le date e i numeri vengono dalle fonti elencate sopra."
 }
