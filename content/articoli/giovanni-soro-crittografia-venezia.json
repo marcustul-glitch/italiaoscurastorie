@@ -1,0 +1,150 @@
+{
+  "slug": "giovanni-soro-crittografia-venezia",
+  "titolo": "Giovanni Soro e i cifristi di Venezia: gli hacker del Doge",
+  "descrizione": "Chi era Giovanni Soro? Storia dei cifristi di Venezia: codici violati, Consiglio dei Dieci, l'ufficio segreto di Palazzo Ducale e il disco di Alberti.",
+  "data": "2026-12-30",
+  "ora": "20:30",
+  "categoria": "Personaggi",
+  "tag": [
+    "Giovanni Soro",
+    "crittografia a Venezia",
+    "spionaggio a Venezia",
+    "cifrari",
+    "Consiglio dei Dieci",
+    "Palazzo Ducale",
+    "bocche di leone",
+    "Serenissima",
+    "Leon Battista Alberti",
+    "codici segreti"
+  ],
+  "argomenti": [
+    "Giovanni Soro",
+    "Repubblica di Venezia",
+    "Consiglio dei Dieci",
+    "Palazzo Ducale",
+    "Leon Battista Alberti"
+  ],
+  "video": {
+    "youtube": "BOgsHsNI7m0",
+    "titolo": "Venezia: gli hacker del Doge che leggevano ogni segreto",
+    "pubblicato": "2026-12-30T20:30:00+01:00",
+    "durata": "PT11M"
+  },
+  "sommario": "**Giovanni Soro** fu il più celebre decifratore della **Repubblica di Venezia**. Il **Consiglio dei Dieci** lo mise al lavoro sulle cifre intorno al **1506**, e per quasi quarant'anni violò messaggi in latino, italiano, spagnolo e francese. Anche il papa gli mandava lettere intercettate. Intorno a lui crebbe a **Palazzo Ducale** un ufficio riservato di segretari alle cifre, con regole severe e una formazione specifica.",
+  "punti_chiave": [
+    "Giovanni Soro lavorò alle cifre per Venezia dal 1506 circa.",
+    "Il Consiglio dei Dieci, nato nel 1310, controllava cifre e sicurezza dello Stato.",
+    "Negli anni 1460 Leon Battista Alberti descrisse un disco cifrante a due alfabeti.",
+    "Dal 1542 Soro fu affiancato da due assistenti.",
+    "Il trattato di Agostino Amadi servì a formare i giovani segretari.",
+    "Nel 1605 Venezia sostituì le chiavi dopo aver scoperto che alcune erano sparite."
+  ],
+  "sezioni": [
+    {
+      "titolo": "La crittografia a Venezia: perché contava tanto",
+      "paragrafi": [
+        "Venezia viveva di commerci e diplomazia. Da Costantinopoli, da Roma e dalla Spagna arrivavano mercanti, ambasciatori e marinai carichi di notizie. Sapere una cosa un giorno prima degli altri poteva valere una fortuna, o salvare una flotta.",
+        "I mercanti mascheravano le parole nelle lettere d'affari. Nel 1571 un mercante incaricato di raccogliere informazioni a Costantinopoli preparò un piccolo codice in cui gli Ottomani diventavano droghe, le persone denaro e il papa un rabbino. Per gli affari di Stato servivano però cifre vere, con segni al posto di lettere e nomi."
+      ]
+    },
+    {
+      "titolo": "Il Consiglio dei Dieci e i servizi segreti",
+      "paragrafi": [
+        "Il **Consiglio dei Dieci** nacque nel **1310**, dopo una congiura, come organo straordinario. Diventò permanente e fu uno dei poteri più temuti della Repubblica, responsabile della sicurezza dello Stato.",
+        "Era il Consiglio a nominare gli addetti alle cifre, approvare i nuovi codici e inviare le chiavi agli ambasciatori. Dal 1539 si aggiunsero gli inquisitori di Stato, in numero di tre.",
+        "Lo Stato raccoglieva notizie anche con le celebri **bocche di leone**, cassette per le denunce. Di norma quelle anonime venivano distrutte, salvo casi gravi, e per procedere servivano maggioranze molto alte."
+      ]
+    },
+    {
+      "titolo": "Chi era Giovanni Soro, il decifratore del Doge",
+      "paragrafi": [
+        "Intorno al **1506** il Consiglio dei Dieci mise ufficialmente Soro al lavoro sulle cifre, alla vigilia della guerra contro la lega di Cambrai. Il suo metodo partiva dall'osservazione: quali segni ricorrono più spesso, quali parole sono probabili, che cosa succede se un'ipotesi è giusta.",
+        "La sua bravura gli valse aumenti e benefici. Nel 1539 presentò ai Dieci un manuale di cifre con parti in italiano, spagnolo e francese."
+      ]
+    },
+    {
+      "titolo": "Perché anche il papa si rivolgeva a Soro",
+      "paragrafi": [
+        "La fama di Soro uscì presto dalla laguna. La corte di Roma gli mandava lettere intercettate da leggere, e lavorò anche per i fiorentini, pur restando al servizio di Venezia.",
+        "Si racconta che da Roma gli inviassero perfino i propri messaggi cifrati per metterli alla prova: se lui non li apriva, si potevano considerare sicuri. Circola anche la voce che a volte dichiarasse inviolabile un codice che sapeva leggere. Non è dimostrata."
+      ]
+    },
+    {
+      "titolo": "Il disco cifrante di Leon Battista Alberti",
+      "paragrafi": [
+        "Se ogni lettera è sostituita sempre dallo stesso segno, basta contare i segni più frequenti per cominciare a indovinare. Negli **anni 1460** Leon Battista Alberti descrisse un rimedio: due dischi concentrici con le lettere.",
+        "Ruotando il disco interno si cambiava alfabeto durante lo stesso messaggio. La medesima lettera assumeva travestimenti diversi e il semplice conteggio non bastava più. Alberti era tra gli autori studiati dai cifristi veneziani."
+      ]
+    },
+    {
+      "titolo": "L'ufficio segreto di Palazzo Ducale e la scuola dei cifristi",
+      "paragrafi": [
+        "Nel **1542** a Soro furono affiancati due assistenti, e da allora la Repubblica pagò almeno tre segretari alle cifre. Lavoravano nella parte alta di Palazzo Ducale, in quella che gli studiosi descrivono come la camera nera di Venezia.",
+        "La storica **Ioanna Iordanou**, che ha studiato i documenti di questo ufficio, ricostruisce regole molto dure sulla riservatezza, con pene che potevano arrivare alla morte. Descrive anche un esame di ammissione, anni di studio delle lingue e una prova finale: decifrare un testo senza avere la chiave. Chi la superava otteneva un aumento; in un caso dei primi del Seicento due apprendisti passarono da quattro a dieci ducati al mese."
+      ]
+    },
+    {
+      "titolo": "Agostino Amadi e il manuale «Delle cifre»",
+      "paragrafi": [
+        "Il mestiere passava spesso di padre in figlio. **Agostino Amadi** scrisse un ampio trattato con metodi per cifrare e decifrare e ricette per inchiostri invisibili.",
+        "Dopo la sua morte, nel **1588**, la vedova consegnò il manoscritto al Consiglio dei Dieci, che lo usò per formare i giovani segretari. Ai figli furono offerti una pensione e un futuro impiego nella cancelleria. Il libro, troppo delicato per essere stampato, è conservato negli archivi di Venezia."
+      ]
+    },
+    {
+      "titolo": "1605: le chiavi sparite e la lezione per le password",
+      "paragrafi": [
+        "Nel **1605** il Consiglio scoprì che diverse vecchie chiavi erano sparite o finite in mani sbagliate, anche perché alcuni ex diplomatici non le avevano restituite. Le chiavi in uso furono sostituite e si tennero registri con nomi e date di consegna e di ritorno.",
+        "Sono regole che conosciamo bene: cambiare le password, togliere l'accesso a chi lascia un incarico e sapere chi ha in mano che cosa. Un codice raffinato serve a poco se la chiave resta in un cassetto."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "domanda": "Chi era Giovanni Soro?",
+      "risposta": "Un segretario alle cifre della Repubblica di Venezia, attivo dal 1506 circa e celebre per la capacità di decifrare messaggi in diverse lingue."
+    },
+    {
+      "domanda": "Venezia aveva dei servizi segreti?",
+      "risposta": "Aveva una rete di informazione diretta dal Consiglio dei Dieci, con ambasciatori, informatori e un ufficio di segretari alle cifre."
+    },
+    {
+      "domanda": "A che cosa servivano le bocche di leone?",
+      "risposta": "A raccogliere denunce scritte. Quelle anonime di norma non venivano considerate, salvo casi gravi."
+    },
+    {
+      "domanda": "Che cos'è il disco cifrante di Alberti?",
+      "risposta": "Uno strumento con due dischi di lettere: ruotando quello interno si cambia alfabeto nel corso del messaggio."
+    },
+    {
+      "domanda": "Dove lavoravano i cifristi di Venezia?",
+      "risposta": "In un ufficio riservato nella parte alta di Palazzo Ducale."
+    }
+  ],
+  "fonti": [
+    {
+      "titolo": "Ioanna Iordanou, The Professionalization of Cryptology in Sixteenth-Century Venice",
+      "url": "https://gwern.net/doc/cs/cryptography/2018-iordanou.pdf"
+    },
+    {
+      "titolo": "Wikipedia: Giovanni Soro",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Soro"
+    },
+    {
+      "titolo": "Wikipedia: Agostino Amadi",
+      "url": "https://en.wikipedia.org/wiki/Agostino_Amadi"
+    },
+    {
+      "titolo": "Crittologia: il Consiglio di Dieci e la crittografia",
+      "url": "http://www.crittologia.eu/storia/veneziaCX.html"
+    },
+    {
+      "titolo": "Wikipedia: Consiglio dei Dieci",
+      "url": "https://it.wikipedia.org/wiki/Consiglio_dei_Dieci"
+    },
+    {
+      "titolo": "Wikipedia: Alberti cipher",
+      "url": "https://en.wikipedia.org/wiki/Alberti_cipher"
+    }
+  ],
+  "nota": "Nino, il protagonista del video, è un personaggio inventato."
+}
