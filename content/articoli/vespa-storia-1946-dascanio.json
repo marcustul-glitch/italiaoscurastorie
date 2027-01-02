@@ -99,5 +99,12 @@
     {"titolo": "Wikipedia: Corradino D'Ascanio", "url": "https://it.wikipedia.org/wiki/Corradino_D%27Ascanio"},
     {"titolo": "Wikipedia: Piaggio Vespa", "url": "https://it.wikipedia.org/wiki/Piaggio_Vespa"}
   ],
+  "video": {
+    "youtube": "-FaP2103hVc",
+    "titolo": "Vespa 1946: la disegnò chi non amava le moto",
+    "pubblicato": "2027-01-02T16:00:00+01:00",
+    "durata": "PT1M3S",
+    "short": true
+  },
   "correlati": ["fiat-mirafiori-operai-anni-60"]
 }
